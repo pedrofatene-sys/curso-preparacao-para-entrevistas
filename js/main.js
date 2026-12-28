@@ -1,8 +1,11 @@
 // Lista de vídeos do YouTube (IDs extraídos das URLs)
 const channels = [
-    { id: 'LakjhD7SWRE', name: 'aula - 01' },
-    { id: 'e8dQeAIUIs8', name: 'aula - 02' },
-    { id: 'd0jiLHJGRwM', name: 'aula - 03' },
+    { id: 'rBw-7TCZJKU', name: 'Como se preparar para uma entrevista de emprego: 6 dicas práticas para mandar bem' },
+    { id: 'e7aFbkN9-dI', name: 'Como responder seus pontos fortes e fracos na entrevista de emprego' },
+    { id: 'z-dQR1Q2Un0', name: 'Por que você quer trabalhar aqui? Como responder na entrevista de emprego.' },
+    { id: 'eOB67RcMklE', name: 'O que fazer quando o recrutador some após a entrevista? Como pedir retorno do processo seletivo?' },
+    { id: 'tOzK7Lb6cn8', name: 'Me fale sobre você: como responder na entrevista de emprego (com exemplo de resposta)' },
+    { id: '5q7cR_amBi4', name: 'Por que você saiu do último emprego? Como responder na entrevista (mesmo se você foi demitido)' }
 ];
 
 // Estado atual
